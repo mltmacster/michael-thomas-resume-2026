@@ -58,6 +58,16 @@ export const resumeData = {
       demo: "https://gcp-architecture-demo.com"
     },
     {
+      title: "LogPro - Logistics & Sales Professional Platform",
+      description: "A comprehensive logistics management platform designed to optimize delivery operations and drive business growth. Features include route optimization for 200+ delivery routes, realtime supply chain tracking, and customer relationship management tools. The platform demonstrates expertise in building scalable, data-driven solutions for complex operational challenges.",
+      technologies: ["React", "Vite", "Tailwind CSS", "Data Visualization", "Route Optimization"],
+      challenges: [
+        "Implemented advanced route optimization algorithms reducing fuel costs by 25%.",
+        "Designed a user-friendly interface for managing complex supply chain data.",
+        "Integrated real-time analytics to track key performance indicators (KPIs) for logistics operations."
+      ]
+    },
+    {
       title: "Cybersecurity Threat Intelligence Platform",
       description: "Built a centralized threat intelligence aggregation platform that automates the collection, normalization, and analysis of Indicators of Compromise (IOCs) from multiple open-source and proprietary feeds. The system features a real-time dashboard for visualizing threat data, automated alert generation for high-severity indicators, and API integration with existing SIEM tools to streamline incident response workflows for the SOC team.",
       technologies: ["Python", "Django", "PostgreSQL", "API Integration"],
@@ -74,6 +84,21 @@ export const resumeData = {
   ],
   experience: [
     {
+      role: "Sales / Customer Service",
+      company: "Ultimate Express Car Wash",
+      location: "Douglasville, GA",
+      period: "June 2025 - Present",
+      achievements: [
+        "Provided exceptional customer service to car wash customers",
+        "Supported daily sales and customer care",
+        "Discuss details and membership options with all customers as part of my service to my customers",
+        "Helped maintain a clean, professional, customer-ready facility",
+        "Named in 26 Google reviews (Mike / Michael / Michael Thomas), all 5 stars - see docs/michael-thomas-review-evidence.md",
+        "Cited for exceptional customer service, explaining wash options and membership, and helping customers beyond the wash",
+        "Described as the kindest and most thorough team member, with an outstanding work ethic"
+      ]
+    },
+    {
       role: "Uber Driver",
       company: "Uber",
       location: "Atlanta, GA",
@@ -85,7 +110,7 @@ export const resumeData = {
       ]
     },
     {
-      role: "Sales / Assistant to Operations Manager",
+      role: "Sales / Customer Service",
       company: "Ultimate Car Wash",
       location: "East Point, GA",
       period: "Jan 2019 - Oct 2019",
