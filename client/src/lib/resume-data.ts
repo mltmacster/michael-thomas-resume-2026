@@ -167,11 +167,25 @@ export const resumeData = {
     {
       role: "Contractor - Systems Engineer",
       company: "Taborian Urgent Care Center",
-      location: "Mound Bayou, MI",
+      location: "Mound Bayou, MS",
       period: "Dec 2011 - Dec 2016",
       achievements: [
-        "Designed and setup computer learning center",
-        "Provided IT support"
+        "Designed and built a distance-learning campus: twelve student desktops and the instructor laptop, each with display, headset, webcam, and wireless, inventoried by serial and MAC address",
+        "Configured the campus network - two wireless routers with static addressing, DHCP, WPA2 security, firewall rules, and VPN access for remote support",
+        "Set up Polycom HDX 6000 video conferencing in two rooms, including the firewall rules it needed",
+        "Documented the site end to end: network diagrams, configuration records, an illustrated guide for local staff, and a disaster recovery plan with a configured spare router",
+        "Provided IT support from concept through implementation, then continued remote support as needed through 2015-2016"
+      ]
+    },
+    {
+      role: "PC Technician",
+      company: "TEKsystems and Advantage Technical Recruiting",
+      location: "Atlanta, GA",
+      period: "2011",
+      achievements: [
+        "Wellcare of Georgia: removed old PCs, reimaged and set up new HP desktops and laptops, and deployed them to users",
+        "HP / Morgan Stanley Smith Barney: led a team of eight removing old PCs and setting up new HP desktops with dual monitors, and installing and setting up new HP printers",
+        "Office deployment and Lotus Notes to Outlook migration for Exel in Fairburn; classroom and lab system removals for Cobb County schools"
       ]
     },
     {
@@ -194,7 +208,17 @@ export const resumeData = {
         "Managed system deployment for SunTrust University",
         "Deployed workstations enterprise wide utilizing Altiris",
         "Managed hardware and software Inventory utilizing Bigfix",
-        "Configured workstations for Novel Login"
+        "Configured workstations for Novell login; PC profile and system transfer with PC Transplant",
+        "Printer setup and installation, including network configuration"
+      ]
+    },
+    {
+      role: "Field Service Representative",
+      company: "Merchandise Support Inc.",
+      location: "Atlanta, GA",
+      period: "Mar 1996 - Apr 1999",
+      achievements: [
+        "Technical support and in-store training on contract for AST Computers, NEC Technologies, and Belkin Components at Computer City, CompUSA, Best Buy, and Micro Center"
       ]
     }
   ],
@@ -205,7 +229,15 @@ export const resumeData = {
       major: "Computer Networking Systems",
       location: "Kennesaw, Georgia",
       year: "2009",
-      details: "GPA: 3.73 | Honors: Student Government Association - President"
+      details: "GPA: 3.79 | Highest Honors | Student Government Association - President"
+    },
+    {
+      school: "ITT Technical Institute",
+      degree: "Coursework toward a Bachelor's in Information System Security - not completed; ITT closed",
+      major: "Information System Security",
+      location: "Kennesaw, Georgia",
+      year: "",
+      details: "Program ended when ITT closed"
     }
   ],
   certifications: [
@@ -247,9 +279,9 @@ export const resumeData = {
       id: "KXB7MM35LLPC"
     },
     {
-      name: "Cisco CCNA 640-802",
+      name: "Cisco CCNA 640-802 Courseware (PrepLogic)",
       date: "Sep 2009",
-      id: "Courseware Certificate of Mastery"
+      id: "Courseware Certificate of Mastery - not a Cisco certification"
     },
     {
       name: "Cyber Security for Control Systems Engineers",
